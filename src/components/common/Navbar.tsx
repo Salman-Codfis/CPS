@@ -1,6 +1,6 @@
 import Button from "@/components/ui/Button";
 import Container from "@/components/ui/Container";
-import logoUrl from "@/assets/Codfis_horizon_Logo.png";
+import logoUrl from "../../assets/Codfis_horizon_Logo.png";
 
 const links = [
   { href: "#services", label: "Services" },
